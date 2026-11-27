@@ -1,10 +1,5 @@
 <!-- Header wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Yang&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-
-<!-- Typing title -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=28&duration=3000&pause=1500&color=FE428E&center=true&vCenter=true&width=650&lines=Bonjour%2C+bienvenue+dans+l'univers+du+code+de+Yang" alt="Typing SVG" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Bonjour%2C%20bienvenue%20dans%20l%27univers%20du%20code%20de%20Yang&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 
 <!-- Tech stack -->
 <p align="center">
