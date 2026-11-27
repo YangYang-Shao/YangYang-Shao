@@ -14,7 +14,7 @@
 
 <!-- Streak stats -->
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=YangYang-Shao&theme=radical&hide_border=true&locale=fr" />
+  <img height="165" src="https://streak-stats.demolab.com?user=YangYang-Shao&theme=radical&hide_border=true&locale=es" />
 </p>
 
 <!-- Contribution snake -->
