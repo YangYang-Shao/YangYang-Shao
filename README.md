@@ -1,5 +1,5 @@
 <!-- Header wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Bonjour%2C%20bienvenue%20dans%20l%27univers%20du%20code%20de%20Yang&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&fontFamily=Brush%20Script%20MT,Snell%20Roundhand,cursive" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Bonjour%2C%20bienvenue%20dans%20l%27univers%20du%20code%20de%20Yang&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&fontFamily=Brush%20Script%20MT,Snell%20Roundhand,cursive" />
 
 <!-- Tech stack -->
 <p align="center">
