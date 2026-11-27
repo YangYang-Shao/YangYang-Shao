@@ -5,3 +5,5 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=YangYang-Shao&theme=dracula&locale=es" alt="GitHub Streak" />
 </p>
+
+![trophy](https://github-profile-trophy.vercel.app/?username=YangYang-Shao&theme=radical&no-frame=true&row=1&column=7)
